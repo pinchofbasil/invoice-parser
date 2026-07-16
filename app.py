@@ -79,5 +79,35 @@ if uploaded_file is not None:
 else:
     st.info("Please upload an invoice file in the sidebar to begin.")
 
-st.markdown("---")  # Це створить тонку горизонтальну лінію-розділювач
-st.markdown("Created by: [Ivanyshyn P.](https://github.com)", unsafe_allow_html=True)
+st.sidebar.markdown(
+    """
+    <style>
+        
+        .sidebar-footer {
+            position: fixed;
+            bottom: 15px;
+            left: 20px;
+            font-size: 13px;
+            color: #7d7d7d;
+            z-index: 999;
+        }
+        
+        .sidebar-footer a {
+            color: #ff4b4b;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease-in-out;
+        }
+        
+        .sidebar-footer a:hover {
+            color: #ff7575;
+            text-decoration: none;
+        }
+    </style>
+    <div class="sidebar-footer">
+        Created by: <a href="https://github.com/pinchofbasil" target="_blank">Ivanyshyn P.</a>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
