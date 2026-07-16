@@ -78,3 +78,6 @@ if uploaded_file is not None:
             st.error(f"An error occurred during parsing: {e}")
 else:
     st.info("Please upload an invoice file in the sidebar to begin.")
+
+st.markdown("---")  # Це створить тонку горизонтальну лінію-розділювач
+st.markdown("Created by: [Ivanyshyn P.](https://github.com)", unsafe_allow_html=True)
